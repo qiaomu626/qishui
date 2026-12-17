@@ -1,6 +1,6 @@
 {
   "code": 123,
-  "version": "1.22",
+  "version": "1.2.3",
   "url": "https://pan.quark.cn/s/fe775ccfb8f1",
   "notes": "1. 修复搜索结果偶尔空白的问题。\n2. 备用域名切换更快。\n3. 更新后如有问题请联系作者。",
   "force": false,
